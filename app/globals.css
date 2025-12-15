@@ -1,0 +1,423 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Sophisticated blue-slate theme inspired by reference design */
+  --background: oklch(0.98 0.008 250);
+  --foreground: oklch(0.18 0.025 250);
+  --card: oklch(0.99 0.005 250);
+  --card-foreground: oklch(0.18 0.025 250);
+  --popover: oklch(0.99 0.005 250);
+  --popover-foreground: oklch(0.18 0.025 250);
+  --primary: oklch(0.52 0.18 250);
+  --primary-foreground: oklch(0.98 0.008 250);
+  --secondary: oklch(0.92 0.015 250);
+  --secondary-foreground: oklch(0.18 0.025 250);
+  --muted: oklch(0.88 0.012 250);
+  --muted-foreground: oklch(0.55 0.02 250);
+  --accent: oklch(0.65 0.15 200);
+  --accent-foreground: oklch(0.98 0.008 250);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.85 0.012 250);
+  --input: oklch(0.85 0.012 250);
+  --ring: oklch(0.52 0.18 250);
+  --chart-1: oklch(0.55 0.2 250);
+  --chart-2: oklch(0.62 0.15 200);
+  --chart-3: oklch(0.48 0.2 270);
+  --chart-4: oklch(0.7 0.18 180);
+  --chart-5: oklch(0.58 0.2 230);
+  --radius: 0.75rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  /* Deep navy gradient theme matching reference image */
+  --background: oklch(0.12 0.035 250);
+  --foreground: oklch(0.97 0.005 250);
+  --card: oklch(0.16 0.03 250);
+  --card-foreground: oklch(0.97 0.005 250);
+  --popover: oklch(0.16 0.03 250);
+  --popover-foreground: oklch(0.97 0.005 250);
+  --primary: oklch(0.68 0.2 250);
+  --primary-foreground: oklch(0.12 0.035 250);
+  --secondary: oklch(0.22 0.035 250);
+  --secondary-foreground: oklch(0.97 0.005 250);
+  --muted: oklch(0.25 0.03 250);
+  --muted-foreground: oklch(0.65 0.015 250);
+  --accent: oklch(0.75 0.18 200);
+  --accent-foreground: oklch(0.12 0.035 250);
+  --destructive: oklch(0.55 0.25 27);
+  --destructive-foreground: oklch(0.97 0.005 250);
+  --border: oklch(0.24 0.03 250);
+  --input: oklch(0.24 0.03 250);
+  --ring: oklch(0.68 0.2 250);
+  --chart-1: oklch(0.65 0.22 250);
+  --chart-2: oklch(0.72 0.18 200);
+  --chart-3: oklch(0.58 0.22 270);
+  --chart-4: oklch(0.78 0.2 180);
+  --chart-5: oklch(0.68 0.22 230);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Enhanced animations and background effects for portfolio */
+@layer utilities {
+  /* Animated gradient background */
+  .gradient-bg {
+    background: linear-gradient(
+      135deg,
+      oklch(0.18 0.08 260) 0%,
+      oklch(0.14 0.06 250) 35%,
+      oklch(0.1 0.05 245) 70%,
+      oklch(0.08 0.04 240) 100%
+    );
+    animation: gradientShift 15s ease infinite;
+    background-size: 200% 200%;
+  }
+
+  @keyframes gradientShift {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  /* Floating orbs */
+  .floating-orb {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, oklch(0.5 0.25 250 / 0.15) 0%, transparent 70%);
+    filter: blur(60px);
+    animation: float 20s ease-in-out infinite;
+    top: 10%;
+    left: -10%;
+    pointer-events: none;
+  }
+
+  .floating-orb-2 {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, oklch(0.6 0.2 200 / 0.12) 0%, transparent 70%);
+    filter: blur(80px);
+    animation: float 25s ease-in-out infinite reverse;
+    bottom: -15%;
+    right: -15%;
+    pointer-events: none;
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translate(0, 0) scale(1);
+    }
+    33% {
+      transform: translate(30px, -30px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+  }
+
+  /* Grid pattern overlay */
+  .grid-overlay {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  /* Updated navigation pills with better hover - removed bounce, added smooth transitions */
+  .nav-pill {
+    padding: 0.65rem 1.75rem;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .nav-pill:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 1);
+    border-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+  }
+
+  /* New CTA button styles matching Contact Me design */
+  .cta-button {
+    padding: 0.75rem 2rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .cta-button:hover::before {
+    opacity: 1;
+  }
+
+  .cta-button-primary {
+    background: rgba(255, 255, 255, 0.95);
+    color: oklch(0.12 0.035 250);
+    border: 2px solid rgba(255, 255, 255, 1);
+  }
+
+  .cta-button-primary:hover {
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+  }
+
+  .cta-button-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .cta-button-secondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.35);
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+  }
+
+  /* Modern tooltip styling */
+  .modern-tooltip {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.95));
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2), 0 2px 8px rgba(0, 0, 0, 0.1);
+    color: oklch(0.12 0.035 250);
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    max-width: 260px;
+  }
+
+  /* Text animations */
+  .fade-in {
+    animation: fadeIn 1s ease-out;
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 1s ease-out;
+  }
+
+  .fade-in-delayed {
+    animation: fadeIn 1.2s ease-out 0.3s both;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Hero text gradient */
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 1) 0%,
+      rgba(255, 255, 255, 0.9) 50%,
+      rgba(200, 220, 255, 0.95) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 60px rgba(255, 255, 255, 0.2);
+  }
+
+  /* Typewriter cursor */
+  .cursor-blink {
+    animation: blink 1s step-end infinite;
+  }
+
+  @keyframes blink {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+
+  /* Updated contact badge hover - removed slide, added subtle lift and glow */
+  .contact-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .contact-badge:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 1);
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+  }
+
+  /* Stars background effect */
+  .stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s ease-in-out infinite;
+  }
+
+  @keyframes twinkle {
+    0%,
+    100% {
+      opacity: 0.3;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
+  /* Better card hover effects - removed scale bounce, added box glow */
+  .card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .card-hover:hover {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+    border-color: var(--primary);
+  }
+
+  /* Text hover effects */
+  .text-hover {
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .text-hover:hover {
+    color: var(--primary);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+}

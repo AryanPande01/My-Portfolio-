@@ -1,0 +1,1595 @@
+[00:00:00.408] Server  LOG      ✓ Ready in 260ms
+[00:00:09.255] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:09.532] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:09.532] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:09.532] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792212138}
+[00:00:16.674] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792219266}
+[00:00:45.534] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/projects color: rgb(120, 120, 120) color: inherit {"dp":"/projects","o":"http://localhost:3000/projects","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792248125}
+[00:02:45.900] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/stats color: rgb(120, 120, 120) color: inherit {"dp":"/stats","o":"http://localhost:3000/stats","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792368502}
+[00:02:47.412] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792370007}
+[00:02:49.113] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792371707}
+[00:04:29.209] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792471812}
+[00:08:36.983] Server  ERROR    ⨯ Error: The default export is not a React Component in "/skills/page"
+[00:08:37.087] Server  ERROR    ⨯ Error: The default export is not a React Component in "/skills/page"
+[00:08:37.213] Server  ERROR    ⨯ Error: The default export is not a React Component in "/skills/page"
+[00:08:37.317] Server  ERROR    ⨯ Error: The default export is not a React Component in "/skills/page"
+[00:08:37.608] Server  ERROR    ⨯ Error: The default export is not a React Component in "/skills/page"
+[00:08:37.699] Server  ERROR    ⨯ Error: The default export is not a React Component in "/skills/page"
+[00:08:37.766] Browser ERROR   uncaughtError: Error: The default export is not a React Component in "/skills/page"
+[00:08:56.616] Server  LOG      ✓ Compiled in 33ms
+[00:09:23.601] Server  LOG      ✓ Compiled in 60ms
+[00:09:29.092] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:29.245] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:29.245] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/skills","route":"/skills"}
+[00:09:29.245] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792771863}
+[00:09:30.540] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792773144}
+[00:09:32.678] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792775281}
+[00:09:52.960] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/projects color: rgb(120, 120, 120) color: inherit {"dp":"/projects","o":"http://localhost:3000/projects","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792795562}
+[00:10:01.105] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/stats color: rgb(120, 120, 120) color: inherit {"dp":"/stats","o":"http://localhost:3000/stats","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792803717}
+[00:10:09.205] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/resume color: rgb(120, 120, 120) color: inherit {"dp":"/resume","o":"http://localhost:3000/resume","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792811820}
+[00:10:11.206] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792813821}
+[00:10:11.816] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792814420}
+[00:10:12.887] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792815492}
+[00:10:35.515] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792838126}
+[00:10:36.772] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/projects color: rgb(120, 120, 120) color: inherit {"dp":"/projects","o":"http://localhost:3000/projects","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792839373}
+[00:10:37.429] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/stats color: rgb(120, 120, 120) color: inherit {"dp":"/stats","o":"http://localhost:3000/stats","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792840041}
+[00:10:38.449] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/resume color: rgb(120, 120, 120) color: inherit {"dp":"/resume","o":"http://localhost:3000/resume","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792841065}
+[00:10:38.817] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792841433}
+[00:10:41.691] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792844296}
+[00:10:43.975] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765792846581}
+[00:13:13.799] Server  LOG      ✓ Compiled in 37ms
+[00:13:49.505] Server  LOG      ✓ Compiled in 30ms
+[00:13:58.208] Server  LOG      ✓ Compiled in 27ms
+[00:14:26.609] Server  LOG      ✓ Compiled in 38ms
+[00:14:54.580] Server  LOG      ✓ Compiled in 38ms
+[00:15:54.714] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765793157325}
+[00:16:11.808] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/projects color: rgb(120, 120, 120) color: inherit {"dp":"/projects","o":"http://localhost:3000/projects","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765793174417}
+[00:19:55.703] Server  LOG      ✓ Compiled in 34ms
+[00:21:05.475] Server  LOG      ✓ Compiled in 32ms
+[00:21:31.423] Server  LOG      ✓ Compiled in 35ms
+[00:21:40.005] Server  LOG      ✓ Compiled in 39ms
+[00:21:46.057] Server  LOG      ✓ Compiled in 36ms
+[00:21:55.714] Server  LOG      ✓ Compiled in 32ms
+[00:21:58.435] Server  LOG      ✓ Compiled in 30ms
+[00:22:01.607] Server  LOG      ✓ Compiled in 37ms
+[00:26:34.030] Server  LOG      ✓ Compiled in 26ms
+[00:27:30.983] Server  LOG      ✓ Compiled in 47ms
+[00:27:31.522] Browser ERROR   ./app/projects/page.tsx:20:1
+Parsing ecmascript source code failed
+  18 |     description: "A full-stack Expense Tracker website that helps users record, track, and analyze their daily income and expenses. The application provides a clean, intuitive interface to add transactions, view balances, and analyze spending patterns over time, with persistent data storage using a backend server. Key Features
+  19 |
+> 20 | ➕ Add Transactions – Easily add income and expense entries with amount and description
+     | ^
+  21 |
+  22 | 📊 Real-time Balance Calculation – Automatically updates total balance, income, and expenses
+  23 |
+
+Unexpected character '➕'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:27:31.522] Browser ERROR   ./app/projects/page.tsx:18:18
+Parsing ecmascript source code failed
+  16 |   {
+  17 |     title: "AI Chat Application",
+> 18 |     description: "A full-stack Expense Tracker website that helps users record, track, and analyze their daily income and expenses. The application provides a clean, intuitive interface to add transactions, view balances, and analyze spending patterns over time, with persistent data storage using a backend server. Key Features
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  19 |
+  20 | ➕ Add Transactions – Easily add income and expense entries with amount and description
+  21 |
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:28:45.545] Server  LOG      ✓ Compiled in 48ms
+[00:29:08.752] Server  LOG      ✓ Compiled in 31ms
+[00:29:09.520] Browser ERROR   ./app/projects/page.tsx:14:1
+Parsing ecmascript source code failed
+  12 |     tech: [React.js
+  13 |
+> 14 | JavaScript (ES6+)
+     | ^^^^^^^^^^
+  15 |
+  16 | CSS
+  17 |
+
+Expected ',', got 'JavaScript'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:29:15.966] Server  LOG      ✓ Compiled in 24ms
+[00:29:16.522] Browser ERROR   ./app/projects/page.tsx:14:1
+Parsing ecmascript source code failed
+  12 |     tech: [React.js
+  13 |
+> 14 | JavaScript (ES6+)
+     | ^^^^^^^^^^
+  15 |
+  16 | CSS
+  17 |
+
+Expected ',', got 'JavaScript'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:29:23.318] Server  LOG      ✓ Compiled in 23ms
+[00:29:23.521] Browser ERROR   ./app/projects/page.tsx:13:17
+Parsing ecmascript source code failed
+  11 |       "A full-stack web application that delivers personalized movie and web-series recommendations based on user preferences such as genre, language, and content type. The platform features secure user authentication, recommendation history tracking, and detailed content information including cast, runtime, and streaming availability. Built with React, Node.js, Express, and MongoDB, and deployed using Vercel and Render, the project demonstrates real-world full-stack development, API integration, and scalable backend design..",
+  12 |     tech: ["React.js",
+> 13 | JavaScript (ES6+)
+     |                 ^
+  14 |
+  15 | CSS
+  16 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:29:27.538] Server  LOG      ✓ Compiled in 48ms
+[00:29:28.521] Browser ERROR   ./app/projects/page.tsx:15:1
+Parsing ecmascript source code failed
+  13 | JavaScript
+  14 |
+> 15 | CSS
+     | ^^^
+  16 |
+  17 | Context API ],
+  18 |     github: "https://github.com",
+
+Expected ',', got 'CSS'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:29:30.521] Browser ERROR   ./app/projects/page.tsx:15:1
+Parsing ecmascript source code failed
+  13 | "JavaScript"
+  14 |
+> 15 | CSS
+     | ^^^
+  16 |
+  17 | Context API ],
+  18 |     github: "https://github.com",
+
+Expected ',', got 'CSS'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:29:33.981] Server  LOG      ✓ Compiled in 27ms
+[00:29:34.521] Browser ERROR   ./app/projects/page.tsx:16:1
+Parsing ecmascript source code failed
+  14 | CSS
+  15 |
+> 16 | Context API ],
+     | ^^^^^^^
+  17 |     github: "https://github.com",
+  18 |     demo: "https://demo.com",
+  19 |   },
+
+Expected ',', got 'Context'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:29:40.238] Server  LOG      ✓ Compiled in 24ms
+[00:29:40.521] Browser ERROR   ./app/projects/page.tsx:16:9
+Parsing ecmascript source code failed
+  14 | "CSS",
+  15 |
+> 16 | Context API ],
+     |         ^^^
+  17 |     github: "https://github.com",
+  18 |     demo: "https://demo.com",
+  19 |   },
+
+Expected ',', got 'API'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:30:17.164] Server  LOG      ✓ Compiled in 39ms
+[00:30:22.593] Server  LOG      ✓ Compiled in 25ms
+[00:30:42.155] Server  LOG      ✓ Compiled in 27ms
+[00:30:42.522] Browser ERROR   ./app/projects/page.tsx:21:1
+Parsing ecmascript source code failed
+  19 |     tech: ["React.js","JavaScript","CSS","Context API",Node.js
+  20 |
+> 21 | Express.js
+     | ^^^^^^^
+  22 |
+  23 | RESTful APIs
+  24 |
+
+Expected ',', got 'Express'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:30:48.166] Server  LOG      ✓ Compiled in 37ms
+[00:30:48.521] Browser ERROR   ./app/projects/page.tsx:22:1
+Parsing ecmascript source code failed
+  20 | Express.js
+  21 |
+> 22 | RESTful APIs
+     | ^^^^^^^
+  23 |
+  24 | ],
+  25 |     github: "https://github.com",
+
+Expected ',', got 'RESTful'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:30:52.521] Browser ERROR   ./app/projects/page.tsx:22:1
+Parsing ecmascript source code failed
+  20 | "Express.js"
+  21 |
+> 22 | RESTful APIs
+     | ^^^^^^^
+  23 |
+  24 | ],
+  25 |     github: "https://github.com",
+
+Expected ',', got 'RESTful'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:30:54.664] Server  LOG      ✓ Compiled in 25ms
+[00:30:55.521] Browser ERROR   ./app/projects/page.tsx:21:9
+Parsing ecmascript source code failed
+  19 |     tech: ["React.js","JavaScript","CSS","Context API","Node.js",
+  20 | "Express.js",
+> 21 | RESTful APIs
+     |         ^^^^
+  22 |
+  23 | ],
+  24 |     github: "https://github.com",
+
+Expected ',', got 'APIs'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:31:00.288] Server  LOG      ✓ Compiled in 26ms
+[00:31:09.592] Server  LOG      ✓ Compiled in 38ms
+[00:31:21.598] Server  LOG      ✓ Compiled in 29ms
+[00:32:33.643] Server  LOG      ✓ Compiled in 34ms
+[00:36:03.780] Server  LOG      ✓ Compiled in 41ms
+[00:36:04.521] Browser ERROR   ./app/projects/page.tsx:27:1
+Parsing ecmascript source code failed
+  25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets
+  26 |
+> 27 | 👥 User-to-User Communication – Supports direct messaging between users
+     | ^
+  28 |
+  29 | 🔄 Live Updates – Messages appear instantly without page refresh
+  30 |
+
+Unexpected character '👥'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:04.521] Browser ERROR   ./app/projects/page.tsx:25:18
+Parsing ecmascript source code failed
+  23 |   {
+  24 |     title: "Web Messenging App",
+> 25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  26 |
+  27 | 👥 User-to-User Communication – Supports direct messaging between users
+  28 |
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:06.522] Browser ERROR   ./app/projects/page.tsx:26:1
+Parsing ecmascript source code failed
+  24 |     title: "Web Messenging App",
+  25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets
+> 26 | 👥 User-to-User Communication – Supports direct messaging between users
+     | ^
+  27 |
+  28 | 🔄 Live Updates – Messages appear instantly without page refresh
+  29 |
+
+Unexpected character '👥'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:06.522] Browser ERROR   ./app/projects/page.tsx:25:18
+Parsing ecmascript source code failed
+  23 |   {
+  24 |     title: "Web Messenging App",
+> 25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  26 | 👥 User-to-User Communication – Supports direct messaging between users
+  27 |
+  28 | 🔄 Live Updates – Messages appear instantly without page refresh
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:12.521] Browser ERROR   ./app/projects/page.tsx:26:1
+Parsing ecmascript source code failed
+  24 |     title: "Web Messenging App",
+  25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets
+> 26 | 👥 User-to-User Communication – Supports direct messaging between users
+     | ^
+  27 | 🔄 Live Updates – Messages appear instantly without page refresh
+  28 | 🧠 Centralized State Management – Efficient state handling using Context API
+  29 |
+
+Unexpected character '👥'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:12.521] Browser ERROR   ./app/projects/page.tsx:25:18
+Parsing ecmascript source code failed
+  23 |   {
+  24 |     title: "Web Messenging App",
+> 25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  26 | 👥 User-to-User Communication – Supports direct messaging between users
+  27 | 🔄 Live Updates – Messages appear instantly without page refresh
+  28 | 🧠 Centralized State Management – Efficient state handling using Context API
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:21.522] Browser ERROR   ./app/projects/page.tsx:26:1
+Parsing ecmascript source code failed
+  24 |     title: "Web Messenging App",
+  25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets 👥 User-to-User Communication – Supports direct messaging between users
+> 26 | 🔄 Live Updates – Messages appear instantly without page refresh
+     | ^
+  27 | 🧠 Centralized State Management – Efficient state handling using Context API
+  28 |
+  29 | 🔐 Backend API Architecture – Secure and scalable REST APIs
+
+Unexpected character '🔄'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:21.522] Browser ERROR   ./app/projects/page.tsx:25:18
+Parsing ecmascript source code failed
+  23 |   {
+  24 |     title: "Web Messenging App",
+> 25 |     description: "💬 Real-Time Messaging – Instant message delivery using WebSockets 👥 User-to-User Communication – Supports direct messaging between users
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  26 | 🔄 Live Updates – Messages appear instantly without page refresh
+  27 | 🧠 Centralized State Management – Efficient state handling using Context API
+  28 |
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[00:36:38.573] Server  LOG      ✓ Compiled in 32ms
+[01:08:35.324] Server  LOG      ✓ Compiled in 30ms
+[01:08:35.521] Browser ERROR   ./app/projects/page.tsx:28:1
+Parsing ecmascript source code failed
+  26 |     tech: [React.js
+  27 |
+> 28 | JavaScript (ES6+)
+     | ^^^^^^^^^^
+  29 |
+  30 | Context API
+  31 |
+
+Expected ',', got 'JavaScript'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:08:44.398] Server  LOG      ✓ Compiled in 25ms
+[01:08:44.520] Browser ERROR   ./app/projects/page.tsx:27:17
+Parsing ecmascript source code failed
+  25 |     description: "A full-stack real-time web messaging application that enables users to communicate instantly through a clean and responsive interface. The application is built using a modular client-server architecture with real-time communication powered by sockets, ensuring fast and reliable message delivery.",
+  26 |     tech: ["React.js",
+> 27 | JavaScript (ES6+)
+     |                 ^
+  28 |
+  29 | Context API
+  30 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:08:50.356] Server  LOG      ✓ Compiled in 39ms
+[01:08:50.521] Browser ERROR   ./app/projects/page.tsx:28:9
+Parsing ecmascript source code failed
+  26 |     tech: ["React.js",
+  27 | "JavaScript (ES6+)",
+> 28 | Context API
+     |         ^^^
+  29 |
+  30 | CSS],
+  31 |     github: "https://github.com",
+
+Expected ',', got 'API'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:08:52.510] Server  LOG      ✓ Compiled in 34ms
+[01:08:53.521] Browser ERROR   ./app/projects/page.tsx:30:1
+Parsing ecmascript source code failed
+  28 | "Context API"
+  29 |
+> 30 | CSS],
+     | ^^^
+  31 |     github: "https://github.com",
+  32 |     demo: "https://demo.com",
+  33 |   },
+
+Expected ',', got 'CSS'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:08:57.521] Browser ERROR   uncaughtError: Error: Objects are not valid as a React child (found: [object CSS]). If you meant to render a collection of children, use an array instead.
+[01:09:01.074] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[01:09:01.125] Server  LOG      ✓ Compiled in 46ms
+[01:09:01.267] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:09:01.522] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:09:01.522] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/projects","route":"/projects"}
+[01:09:01.522] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/projects color: rgb(120, 120, 120) color: inherit {"dp":"/projects","o":"http://localhost:3000/projects","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765796344072}
+[01:09:03.573] Server  LOG      ✓ Compiled in 35ms
+[01:09:05.697] Server  LOG      ✓ Compiled in 46ms
+[01:09:08.273] Server  LOG      ✓ Compiled in 39ms
+[01:09:12.762] Server  LOG      ✓ Compiled in 33ms
+[01:09:16.595] Server  LOG      ✓ Compiled in 26ms
+[01:09:34.599] Server  LOG      ✓ Compiled in 38ms
+[01:09:43.654] Server  LOG      ✓ Compiled in 28ms
+[01:09:44.522] Browser ERROR   ./app/projects/page.tsx:28:1
+Parsing ecmascript source code failed
+  26 |     tech: ["Socket.IO","React.js","JavaScript","Context API","CSS",Node.js
+  27 |
+> 28 | Express.js
+     | ^^^^^^^
+  29 |
+  30 | RESTful APIs],
+  31 |     github: "https://github.com",
+
+Expected ',', got 'Express'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:09:49.356] Server  LOG      ✓ Compiled in 24ms
+[01:09:49.521] Browser ERROR   ./app/projects/page.tsx:29:1
+Parsing ecmascript source code failed
+  27 | Express.js
+  28 |
+> 29 | RESTful APIs],
+     | ^^^^^^^
+  30 |     github: "https://github.com",
+  31 |     demo: "https://demo.com",
+  32 |   },
+
+Expected ',', got 'RESTful'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:09:52.521] Browser ERROR   ./app/projects/page.tsx:29:1
+Parsing ecmascript source code failed
+  27 | "Express.js"
+  28 |
+> 29 | RESTful APIs],
+     | ^^^^^^^
+  30 |     github: "https://github.com",
+  31 |     demo: "https://demo.com",
+  32 |   },
+
+Expected ',', got 'RESTful'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:09:56.520] Browser ERROR   ./app/projects/page.tsx:27:1
+Parsing ecmascript source code failed
+  25 |     description: "A full-stack real-time web messaging application that enables users to communicate instantly through a clean and responsive interface. The application is built using a modular client-server architecture with real-time communication powered by sockets, ensuring fast and reliable message delivery.",
+  26 |     tech: ["Socket.IO","React.js","JavaScript","Context API","CSS","Node.js","Express.js"
+> 27 | RESTful APIs],
+     | ^^^^^^^
+  28 |     github: "https://github.com",
+  29 |     demo: "https://demo.com",
+  30 |   },
+
+Expected ',', got 'RESTful'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:09:59.500] Server  LOG      ✓ Compiled in 24ms
+[01:10:00.521] Browser ERROR   ./app/projects/page.tsx:27:1
+Parsing ecmascript source code failed
+  25 |     description: "A full-stack real-time web messaging application that enables users to communicate instantly through a clean and responsive interface. The application is built using a modular client-server architecture with real-time communication powered by sockets, ensuring fast and reliable message delivery.",
+  26 |     tech: ["Socket.IO","React.js","JavaScript","Context API","CSS","Node.js","Express.js"
+> 27 | "RESTful APIs"],
+     | ^^^^^^^^^^^^^^
+  28 |     github: "https://github.com",
+  29 |     demo: "https://demo.com",
+  30 |   },
+
+Expected ',', got 'string literal (RESTful APIs, "RESTful APIs")'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:10:36.606] Server  LOG      ✓ Compiled in 34ms
+[01:24:28.711] Server  LOG      ✓ Compiled in 63ms
+[01:24:29.521] Browser ERROR   ./app/projects/page.tsx:32:18
+Parsing ecmascript source code failed
+  30 |   {
+  31 |     title: "Portfolio Generator",
+> 32 |     description: "FoodMate is a console-based food ordering and delivery system built using C++ and object-oriented programming principles.  
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  33 | The project simulates a real-world food delivery platform where customers can browse restaurants, filter menus, place orders, apply offers, make payments, chat with delivery partners, and rate their experience.
+  34 |
+  35 | It features multiple user roles (Customer, Restaurant Owner, Delivery Partner), dynamic order tracking, loyalty rewards, promo codes, payment abstraction, and rating systems.  
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:24:44.321] Server  LOG      ✓ Compiled in 23ms
+[01:24:44.521] Browser ERROR   ./app/projects/page.tsx:32:18
+Parsing ecmascript source code failed
+  30 |   {
+  31 |     title: "Portfolio Generator",
+> 32 |     description: "FoodMate is a console-based food ordering and delivery system built using C++ and object-oriented programming principles.  
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  33 | The project simulates a real-world food delivery platform where customers can browse restaurants, filter menus, place orders, apply offers, make payments, chat with delivery partners, and rate their experience.
+  34 |
+  35 | It features multiple user roles (Customer, Restaurant Owner, Delivery Partner), dynamic order tracking, loyalty rewards, promo codes, payment abstraction, and rating systems.  
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:24:49.521] Browser ERROR   ./app/projects/page.tsx:32:18
+Parsing ecmascript source code failed
+  30 |   {
+  31 |     title: "Portfolio Generator",
+> 32 |     description: "FoodMate is a console-based food ordering and delivery system built using C++ and object-oriented programming principles.  
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  33 | The project simulates a real-world food delivery platform where customers can browse restaurants, filter menus, place orders, apply offers, make payments, chat with delivery partners, and rate their experience.
+  34 |
+  35 | It features multiple user roles (Customer, Restaurant Owner, Delivery Partner), dynamic order tracking, loyalty rewards, promo codes, payment abstraction, and rating systems.  
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:24:51.521] Browser ERROR   ./app/projects/page.tsx:32:18
+Parsing ecmascript source code failed
+  30 |   {
+  31 |     title: "Portfolio Generator",
+> 32 |     description: "FoodMate is a console-based food ordering and delivery system built using C++ and object-oriented programming principles.  The project simulates a real-world food delivery platform where customers can browse restaurants, filter menus, place orders, apply offers, make payments, chat with delivery partners, and rate their experience.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  33 |
+  34 | It features multiple user roles (Customer, Restaurant Owner, Delivery Partner), dynamic order tracking, loyalty rewards, promo codes, payment abstraction, and rating systems.  
+  35 | The project demonstrates strong use of OOP concepts such as abstraction, inheritance, polymorphism, and encapsulation, along with effective use of STL containers and system-level design.
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:24:54.521] Browser ERROR   ./app/projects/page.tsx:32:18
+Parsing ecmascript source code failed
+  30 |   {
+  31 |     title: "Portfolio Generator",
+> 32 |     description: "FoodMate is a console-based food ordering and delivery system built using C++ and object-oriented programming principles.  The project simulates a real-world food delivery platform where customers can browse restaurants, filter menus, place orders, apply offers, make payments, chat with delivery partners, and rate their experience.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  33 | It features multiple user roles (Customer, Restaurant Owner, Delivery Partner), dynamic order tracking, loyalty rewards, promo codes, payment abstraction, and rating systems.  
+  34 | The project demonstrates strong use of OOP concepts such as abstraction, inheritance, polymorphism, and encapsulation, along with effective use of STL containers and system-level design.
+  35 | ",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:25:02.521] Browser ERROR   ./app/projects/page.tsx:32:18
+Parsing ecmascript source code failed
+  30 |   {
+  31 |     title: "Portfolio Generator",
+> 32 |     description: "FoodMate is a console-based food ordering and delivery system built using C++ and object-oriented programming principles.  The project simulates a real-world food delivery platform where customers can browse restaurants, filter menus, place orders, apply offers, make payments, chat with delivery partners, and rate their experience.It features multiple user roles (Customer, Restaurant Owner, Delivery Partner), dynamic order tracking, loyalty rewards, promo codes, payment abstraction, and rating systems.  
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  33 | The project demonstrates strong use of OOP concepts such as abstraction, inheritance, polymorphism, and encapsulation, along with effective use of STL containers and system-level design.
+  34 | ",
+  35 |     tech: ["React", "Firebase", "Tailwind CSS", "Framer Motion"],
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:25:05.521] Browser ERROR   ./app/projects/page.tsx:33:1
+Parsing ecmascript source code failed
+  31 |     title: "Portfolio Generator",
+  32 |     description: "FoodMate is a console-based food ordering and delivery system built using C++ and object-oriented programming principles.  The project simulates a real-world food delivery platform where customers can browse restaurants, filter menus, place orders, apply offers, make payments, chat with delivery partners, and rate their experience.It features multiple user roles (Customer, Restaurant Owner, Delivery Partner), dynamic order tracking, loyalty rewards, promo codes, payment abstraction, and rating systems.  The project demonstrates strong use of OOP concepts such as abstraction, inheritance, polymorphism, and encapsulation, along with effective use of STL containers and system-level design.
+> 33 | ",
+     | ^^
+  34 |     tech: ["React", "Firebase", "Tailwind CSS", "Framer Motion"],
+  35 |     github: "https://github.com",
+  36 |     demo: "https://demo.com",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:25:32.931] Server  LOG      ✓ Compiled in 29ms
+[01:25:55.629] Server  LOG      ✓ Compiled in 29ms
+[01:26:04.917] Server  LOG      ✓ Compiled in 26ms
+[01:27:13.607] Server  LOG      ✓ Compiled in 36ms
+[01:38:05.041] Server  LOG      ✓ Compiled in 39ms
+[01:38:10.510] Server  LOG      ✓ Compiled in 31ms
+[01:38:18.493] Server  LOG      ✓ Compiled in 33ms
+[01:38:46.088] Server  LOG      ✓ Compiled in 30ms
+[01:39:14.131] Server  LOG      ✓ Compiled in 36ms
+[01:42:01.678] Server  LOG      ✓ Compiled in 42ms
+[01:42:02.522] Browser ERROR   ./app/projects/page.tsx:46:18
+Parsing ecmascript source code failed
+  44 |   {
+  45 |     title: "Weather Dashboard",
+> 46 |     description: "A console-based Music Playlist Manager built using Doubly Linked Lists, designed to simulate the core functionality of a real music player.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  47 | The application allows users to dynamically manage a playlist by adding songs, navigating forward and backward between tracks, and playing the currently selected song.
+  48 |
+  49 | The project focuses on data structure fundamentals, demonstrating efficient traversal in both directions using previous and next pointers. It highlights strong understanding of linked list operations, memory management, and pointer manipulation, with implementations written in C, C++, and Java to showcase language-level differences and versatility.",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:42:06.521] Browser ERROR   ./app/projects/page.tsx:46:18
+Parsing ecmascript source code failed
+  44 |   {
+  45 |     title: "Weather Dashboard",
+> 46 |     description: "A console-based Music Playlist Manager built using Doubly Linked Lists, designed to simulate the core functionality of a real music player.The application allows users to dynamically manage a playlist by adding songs, navigating forward and backward between tracks, and playing the currently selected song.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  47 |
+  48 | The project focuses on data structure fundamentals, demonstrating efficient traversal in both directions using previous and next pointers. It highlights strong understanding of linked list operations, memory management, and pointer manipulation, with implementations written in C, C++, and Java to showcase language-level differences and versatility.",
+  49 |     tech: ["Next.js", "Weather API", "Mapbox", "Chart.js"],
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:42:32.993] Server  LOG      ✓ Compiled in 32ms
+[01:42:36.609] Server  LOG      ✓ Compiled in 37ms
+[01:43:16.027] Server  LOG      ✓ Compiled in 27ms
+[01:43:18.159] Server  LOG      ✓ Compiled in 37ms
+[01:43:18.521] Browser ERROR   ./app/projects/page.tsx:47:22
+Parsing ecmascript source code failed
+  45 |     title: "Music Playlist Manager",
+  46 |     description: "A console-based Music Playlist Manager built using Doubly Linked Lists, designed to simulate the core functionality of a real music player.The application allows users to dynamically manage a playlist by adding songs, navigating forward and backward between tracks, and playing the currently selected song.The project focuses on data structure fundamentals, demonstrating efficient traversal in both directions using previous and next pointers. It highlights strong understanding of linked list operations, memory management, and pointer manipulation, with implementations written in C, C++, and Java to showcase language-level differences and versatility.",
+> 47 |     tech: ["C","Cpp,""],
+     |                      ^^^
+  48 |     github: "https://github.com",
+  49 |     demo: "https://demo.com",
+  50 |   },
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:44:38.028] Server  LOG      ✓ Compiled in 37ms
+[01:45:08.549] Server  LOG      ✓ Compiled in 29ms
+[01:45:15.930] Server  LOG      ✓ Compiled in 37ms
+[01:45:26.436] Server  LOG      ✓ Compiled in 27ms
+[01:45:30.155] Server  LOG      ✓ Compiled in 35ms
+[01:45:30.521] Browser ERROR   ./app/projects/page.tsx:19:49
+Parsing ecmascript source code failed
+  17 |     title: "eXpense Tracker website",
+  18 |     description: "A full-stack Expense Tracker website that helps users record, track, and analyze their daily income and expenses. The application provides a clean, intuitive interface to add transactions, view balances, and analyze spending patterns over time, with persistent data storage using a backend server. ",
+> 19 |     tech: ["React.js","JavaScript","CSS",,"VITE""Context API","Node.js","Express.js","RESTful APIs","MongoDB"],
+     |                                                 ^^^^^^^^^^^^^
+  20 |     github: "https://github.com",
+  21 |     demo: "https://demo.com",
+  22 |   },
+
+Expected ',', got 'string literal (Context API, "Context API")'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:45:32.521] Browser ERROR   ./app/projects/page.tsx:19:48
+Parsing ecmascript source code failed
+  17 |     title: "eXpense Tracker website",
+  18 |     description: "A full-stack Expense Tracker website that helps users record, track, and analyze their daily income and expenses. The application provides a clean, intuitive interface to add transactions, view balances, and analyze spending patterns over time, with persistent data storage using a backend server. ",
+> 19 |     tech: ["React.js","JavaScript","CSS","VITE""Context API","Node.js","Express.js","RESTful APIs","MongoDB"],
+     |                                                ^^^^^^^^^^^^^
+  20 |     github: "https://github.com",
+  21 |     demo: "https://demo.com",
+  22 |   },
+
+Expected ',', got 'string literal (Context API, "Context API")'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:46:10.964] Server  LOG      ✓ Compiled in 35ms
+[01:46:16.678] Server  LOG      ✓ Compiled in 27ms
+[01:47:22.319] Server  LOG      ✓ Compiled in 28ms
+[01:47:31.704] Server  LOG      ✓ Compiled in 32ms
+[01:47:32.521] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. Music Playlist Manager
+[01:47:44.603] Server  LOG      ✓ Compiled in 33ms
+[01:48:54.181] Server  LOG      ✓ Compiled in 33ms
+[01:48:54.521] Browser ERROR   ./app/projects/page.tsx:53:18
+Parsing ecmascript source code failed
+  51 |   {
+  52 |     title: "Generative AI Chat AI",
+> 53 |     description: "A Generative AI–powered chatbot built using TypeScript and Node.js, designed to handle natural language conversations through a clean and scalable backend architecture. The project focuses on integrating AI-driven responses while maintaining strong type safety, modular design, and maintainable code structure.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  54 |
+  55 | The chatbot processes user inputs, communicates with a GenAI model to generate intelligent responses, and returns contextual replies in real time. TypeScript ensures reliability and clarity across the codebase, making the system easy to extend with features such as conversation memory, API integrations, or deployment-ready endpoints.",
+  56 |     tech: ["C","Cpp","Java","Data Structures","Data Strucutres And Application"],
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:49:01.521] Browser ERROR   ./app/projects/page.tsx:53:18
+Parsing ecmascript source code failed
+  51 |   {
+  52 |     title: "Generative AI Chat Bot",
+> 53 |     description: "A Generative AI–powered chatbot built using TypeScript and Node.js, designed to handle natural language conversations through a clean and scalable backend architecture. The project focuses on integrating AI-driven responses while maintaining strong type safety, modular design, and maintainable code structure.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  54 | The chatbot processes user inputs, communicates with a GenAI model to generate intelligent responses, and returns contextual replies in real time. TypeScript ensures reliability and clarity across the codebase, making the system easy to extend with features such as conversation memory, API integrations, or deployment-ready endpoints.",
+  55 |     tech: ["C","Cpp","Java","Data Structures","Data Strucutres And Application"],
+  56 |     github: "https://github.com",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:49:30.513] Server  LOG      ✓ Compiled in 33ms
+[01:49:36.754] Server  LOG      ✓ Compiled in 29ms
+[01:49:41.597] Server  LOG      ✓ Compiled in 26ms
+[01:49:55.599] Server  LOG      ✓ Compiled in 29ms
+[01:51:16.802] Server  LOG      ✓ Compiled in 31ms
+[01:51:17.521] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. Generative AI Chat Bot
+[01:51:45.149] Server  LOG      ✓ Compiled in 30ms
+[01:51:45.521] Browser ERROR   ./app/projects/page.tsx:60:18
+Parsing ecmascript source code failed
+  58 |   {
+  59 |     title: "Generative AI Chat Bot",
+> 60 |     description: "A URL Shortener backend application built using Node.js and Express, designed with a clean MVC architecture for scalability and maintainability. The project allows users to generate short, shareable URLs that redirect to original long URLs while tracking usage securely.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  61 |
+  62 | The application is structured with controllers, routes, models, services, and middlewares, showcasing real-world backend design practices. It includes user authentication, protected routes, and database integration for persistent URL storage.",
+  63 |     tech: ["Typescript","API","TSX"],
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:51:49.521] Browser ERROR   ./app/projects/page.tsx:60:18
+Parsing ecmascript source code failed
+  58 |   {
+  59 |     title: "Generative AI Chat Bot",
+> 60 |     description: "A URL Shortener backend application built using Node.js and Express, designed with a clean MVC architecture for scalability and maintainability. The project allows users to generate short, shareable URLs that redirect to original long URLs while tracking usage securely.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  61 | The application is structured with controllers, routes, models, services, and middlewares, showcasing real-world backend design practices. It includes user authentication, protected routes, and database integration for persistent URL storage.",
+  62 |     tech: ["Typescript","API","TSX"],
+  63 |     github: "https://github.com",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:51:51.521] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. Generative AI Chat Bot
+[01:51:51.521] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. Generative AI Chat Bot
+[01:52:04.805] Server  LOG      ✓ Compiled in 31ms
+[01:52:28.899] Server  LOG      ✓ Compiled in 34ms
+[01:52:29.521] Browser ERROR   ./app/projects/page.tsx:62:1
+Parsing ecmascript source code failed
+  60 |     description: "A URL Shortener backend application built using Node.js and Express, designed with a clean MVC architecture for scalability and maintainability. The project allows users to generate short, shareable URLs that redirect to original long URLs while tracking usage securely.The application is structured with controllers, routes, models, services, and middlewares, showcasing real-world backend design practices. It includes user authentication, protected routes, and database integration for persistent URL storage.",
+  61 |     tech: [JavaScript
+> 62 | 67.1%
+     | ^^^^
+  63 |  
+  64 | EJS
+  65 | 32.9%],
+
+Expected ',', got 'numeric literal (67.1, 67.1)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:52:31.987] Server  LOG      ✓ Compiled in 35ms
+[01:52:32.520] Browser ERROR   ./app/projects/page.tsx:62:1
+Parsing ecmascript source code failed
+  60 |     description: "A URL Shortener backend application built using Node.js and Express, designed with a clean MVC architecture for scalability and maintainability. The project allows users to generate short, shareable URLs that redirect to original long URLs while tracking usage securely.The application is structured with controllers, routes, models, services, and middlewares, showcasing real-world backend design practices. It includes user authentication, protected routes, and database integration for persistent URL storage.",
+  61 |     tech: [JavaScript
+> 62 | EJS
+     | ^^^
+  63 | 32.9%],
+  64 |     github: "https://github.com",
+  65 |     demo: "https://demo.com",
+
+Expected ',', got 'EJS'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:52:34.555] Server  LOG      ✓ Compiled in 26ms
+[01:52:35.521] Browser ERROR   ./app/projects/page.tsx:61:12
+Parsing ecmascript source code failed
+  59 |     title: "🔗 URL Shortener (Node.js, Express, MVC Architecture)",
+  60 |     description: "A URL Shortener backend application built using Node.js and Express, designed with a clean MVC architecture for scalability and maintainability. The project allows users to generate short, shareable URLs that redirect to original long URLs while tracking usage securely.The application is structured with controllers, routes, models, services, and middlewares, showcasing real-world backend design practices. It includes user authentication, protected routes, and database integration for persistent URL storage.",
+> 61 |     tech: ["JavaScript
+     |            ^^^^^^^^^^^
+  62 | EJS"
+  63 | 32.9%],
+  64 |     github: "https://github.com",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:52:37.157] Server  LOG      ✓ Compiled in 35ms
+[01:52:37.521] Browser ERROR   ./app/projects/page.tsx:62:1
+Parsing ecmascript source code failed
+  60 |     description: "A URL Shortener backend application built using Node.js and Express, designed with a clean MVC architecture for scalability and maintainability. The project allows users to generate short, shareable URLs that redirect to original long URLs while tracking usage securely.The application is structured with controllers, routes, models, services, and middlewares, showcasing real-world backend design practices. It includes user authentication, protected routes, and database integration for persistent URL storage.",
+  61 |     tech: [JavaScript
+> 62 | EJS
+     | ^^^
+  63 | 32.9%],
+  64 |     github: "https://github.com",
+  65 |     demo: "https://demo.com",
+
+Expected ',', got 'EJS'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:52:41.533] Server  LOG      ✓ Compiled in 32ms
+[01:52:42.521] Browser ERROR   ./app/projects/page.tsx:63:1
+Parsing ecmascript source code failed
+  61 |     tech: ["JavaScript",
+  62 | EJS
+> 63 | 32.9%],
+     | ^^^^
+  64 |     github: "https://github.com",
+  65 |     demo: "https://demo.com",
+  66 |   }
+
+Expected ',', got 'numeric literal (32.9, 32.9)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:52:45.521] Browser ERROR   ./app/projects/page.tsx:63:1
+Parsing ecmascript source code failed
+  61 |     tech: ["JavaScript",
+  62 | "EJS"
+> 63 | 32.9%],
+     | ^^^^
+  64 |     github: "https://github.com",
+  65 |     demo: "https://demo.com",
+  66 |   }
+
+Expected ',', got 'numeric literal (32.9, 32.9)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:52:52.853] Server  LOG      ✓ Compiled in 32ms
+[01:52:56.005] Server  LOG      ✓ Compiled in 26ms
+[01:53:43.429] Server  LOG      ✓ Compiled in 23ms
+[01:53:44.521] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 🔗 URL Shortener (Node.js, Express, MVC Architecture)
+[01:54:05.731] Server  LOG      ✓ Compiled in 37ms
+[01:54:06.521] Browser ERROR   ./app/projects/page.tsx:66:12
+Parsing ecmascript source code failed
+  64 |   },
+  65 |   {
+> 66 |     title: "chat-app-with-game
+     |            ^^^^^^^^^^^^^^^^^^^
+  67 | Public
+  68 | AryanPande01/chat-app-with-game
+  69 | ",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:55:24.789] Server  LOG      ✓ Compiled in 36ms
+[01:55:25.521] Browser ERROR   ./app/projects/page.tsx:67:18
+Parsing ecmascript source code failed
+  65 |   {
+  66 |     title: "chat-app-with-game",
+> 67 |     description: "A real-time chat application integrated with a Tic-Tac-Toe game, built using React for the frontend and Node.js for the backend. The project combines interactive gameplay with live messaging, allowing users to communicate while playing the game in the same interface.
+     |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  68 | The frontend is structured with reusable React components such as Board, Square, and ChatBox, demonstrating effective component-based architecture and state management. The backend server handles communication and game-related logic, enabling smooth interaction between players.",
+  69 |     tech: ["JavaScript","EJS"],
+  70 |     github: "https://github.com",
+
+Unterminated string constant
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:55:56.732] Server  LOG      ✓ Compiled in 37ms
+[01:55:57.522] Browser ERROR   ./app/projects/page.tsx:69:1
+Parsing ecmascript source code failed
+  67 |     description: "A real-time chat application integrated with a Tic-Tac-Toe game, built using React for the frontend and Node.js for the backend. The project combines interactive gameplay with live messaging, allowing users to communicate while playing the game in the same interface.The frontend is structured with reusable React components such as Board, Square, and ChatBox, demonstrating effective component-based architecture and state management. The backend server handles communication and game-related logic, enabling smooth interaction between players.",
+  68 |     tech: [JavaScript
+> 69 | 52.2%
+     | ^^^^
+  70 |  
+  71 | HTML
+  72 | 33.4%
+
+Expected ',', got 'numeric literal (52.2, 52.2)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:55:59.521] Browser ERROR   ./app/projects/page.tsx:69:1
+Parsing ecmascript source code failed
+  67 |     description: "A real-time chat application integrated with a Tic-Tac-Toe game, built using React for the frontend and Node.js for the backend. The project combines interactive gameplay with live messaging, allowing users to communicate while playing the game in the same interface.The frontend is structured with reusable React components such as Board, Square, and ChatBox, demonstrating effective component-based architecture and state management. The backend server handles communication and game-related logic, enabling smooth interaction between players.",
+  68 |     tech: ["JavaScript"
+> 69 | 52.2%
+     | ^^^^
+  70 |  
+  71 | HTML
+  72 | 33.4%
+
+Expected ',', got 'numeric literal (52.2, 52.2)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:03.326] Server  LOG      ✓ Compiled in 27ms
+[01:56:03.521] Browser ERROR   ./app/projects/page.tsx:69:1
+Parsing ecmascript source code failed
+  67 |     description: "A real-time chat application integrated with a Tic-Tac-Toe game, built using React for the frontend and Node.js for the backend. The project combines interactive gameplay with live messaging, allowing users to communicate while playing the game in the same interface.The frontend is structured with reusable React components such as Board, Square, and ChatBox, demonstrating effective component-based architecture and state management. The backend server handles communication and game-related logic, enabling smooth interaction between players.",
+  68 |     tech: ["JavaScript"
+> 69 | HTML
+     | ^^^^
+  70 | 33.4%
+  71 |  
+  72 | CSS
+
+Expected ',', got 'HTML'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:09.522] Browser ERROR   ./app/projects/page.tsx:69:1
+Parsing ecmascript source code failed
+  67 |     description: "A real-time chat application integrated with a Tic-Tac-Toe game, built using React for the frontend and Node.js for the backend. The project combines interactive gameplay with live messaging, allowing users to communicate while playing the game in the same interface.The frontend is structured with reusable React components such as Board, Square, and ChatBox, demonstrating effective component-based architecture and state management. The backend server handles communication and game-related logic, enabling smooth interaction between players.",
+  68 |     tech: ["JavaScript"
+> 69 | HTML
+     | ^^^^
+  70 |  
+  71 | CSS
+  72 | 14.4%],
+
+Expected ',', got 'HTML'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:15.820] Server  LOG      ✓ Compiled in 25ms
+[01:56:16.521] Browser ERROR   ./app/projects/page.tsx:69:1
+Parsing ecmascript source code failed
+  67 |     description: "A real-time chat application integrated with a Tic-Tac-Toe game, built using React for the frontend and Node.js for the backend. The project combines interactive gameplay with live messaging, allowing users to communicate while playing the game in the same interface.The frontend is structured with reusable React components such as Board, Square, and ChatBox, demonstrating effective component-based architecture and state management. The backend server handles communication and game-related logic, enabling smooth interaction between players.",
+  68 |     tech: ["JavaScript"
+> 69 | "HTML"
+     | ^^^^^^
+  70 |  
+  71 | CSS
+  72 | 14.4%],
+
+Expected ',', got 'string literal (HTML, "HTML")'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:18.692] Server  LOG      ✓ Compiled in 36ms
+[01:56:19.520] Browser ERROR   ./app/projects/page.tsx:71:1
+Parsing ecmascript source code failed
+  69 | "HTML"
+  70 |  
+> 71 | CSS
+     | ^^^
+  72 | 14.4%],
+  73 |     github: "https://github.com",
+  74 |     demo: "https://demo.com",
+
+Expected ',', got 'CSS'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:22.521] Browser ERROR   ./app/projects/page.tsx:70:1
+Parsing ecmascript source code failed
+  68 |     tech: ["JavaScript",
+  69 | "HTML"
+> 70 | CSS
+     | ^^^
+  71 | 14.4%],
+  72 |     github: "https://github.com",
+  73 |     demo: "https://demo.com",
+
+Expected ',', got 'CSS'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:26.120] Server  LOG      ✓ Compiled in 34ms
+[01:56:26.521] Browser ERROR   ./app/projects/page.tsx:70:1
+Parsing ecmascript source code failed
+  68 |     tech: ["JavaScript",
+  69 | "HTML"
+> 70 | "CSS"
+     | ^^^^^
+  71 | 14.4%],
+  72 |     github: "https://github.com",
+  73 |     demo: "https://demo.com",
+
+Expected ',', got 'string literal (CSS, "CSS")'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:31.433] Server  LOG      ✓ Compiled in 31ms
+[01:56:32.521] Browser ERROR   ./app/projects/page.tsx:71:1
+Parsing ecmascript source code failed
+  69 | "HTML",
+  70 | "CSS"
+> 71 | 14.4%],
+     | ^^^^
+  72 |     github: "https://github.com",
+  73 |     demo: "https://demo.com",
+  74 |   }
+
+Expected ',', got 'numeric literal (14.4, 14.4)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:34.521] Browser ERROR   ./app/projects/page.tsx:70:1
+Parsing ecmascript source code failed
+  68 |     tech: ["JavaScript","HTML",
+  69 | "CSS"
+> 70 | 14.4%],
+     | ^^^^
+  71 |     github: "https://github.com",
+  72 |     demo: "https://demo.com",
+  73 |   }
+
+Expected ',', got 'numeric literal (14.4, 14.4)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:56:36.521] Browser ERROR   ./app/projects/page.tsx:69:1
+Parsing ecmascript source code failed
+  67 |     description: "A real-time chat application integrated with a Tic-Tac-Toe game, built using React for the frontend and Node.js for the backend. The project combines interactive gameplay with live messaging, allowing users to communicate while playing the game in the same interface.The frontend is structured with reusable React components such as Board, Square, and ChatBox, demonstrating effective component-based architecture and state management. The backend server handles communication and game-related logic, enabling smooth interaction between players.",
+  68 |     tech: ["JavaScript","HTML","CSS"
+> 69 | 14.4%],
+     | ^^^^
+  70 |     github: "https://github.com",
+  71 |     demo: "https://demo.com",
+  72 |   }
+
+Expected ',', got 'numeric literal (14.4, 14.4)'
+
+Import traces:
+  Client Component Browser:
+    ./app/projects/page.tsx [Client Component Browser]
+    ./app/projects/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/projects/page.tsx [Client Component SSR]
+    ./app/projects/page.tsx [Server Component]
+[01:57:37.328] Server  LOG      ✓ Compiled in 25ms
+[01:59:27.465] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/stats color: rgb(120, 120, 120) color: inherit {"dp":"/stats","o":"http://localhost:3000/stats","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765799370107}
+[01:59:32.663] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/resume color: rgb(120, 120, 120) color: inherit {"dp":"/resume","o":"http://localhost:3000/resume","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765799375310}
+[02:06:38.266] Server  LOG      ✓ Compiled in 32ms
+[02:06:48.020] Server  LOG      ✓ Compiled in 26ms
+[02:06:53.092] Server  LOG      ✓ Compiled in 35ms
+[02:07:29.527] Server  LOG      ✓ Compiled in 33ms
+[02:07:29.630] Browser ERROR   ./app/resume/page.tsx:138:35
+Parsing ecmascript source code failed
+  136 |             </TooltipTrigger>
+  137 |
+> 138 |             TooltipTrigger asChild>
+      |                                   ^
+  139 |               <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 mb-8 card-hover cursor-pointer print:bg-white print:text-black">
+  140 |                 <div className="flex items-center gap-3 mb-4">
+  141 |                   <GraduationCap className="w-6 h-6 text-accent" />
+
+Unexpected token. Did you mean `{'>'}` or `&gt;`?
+
+Import traces:
+  Client Component Browser:
+    ./app/resume/page.tsx [Client Component Browser]
+    ./app/resume/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/resume/page.tsx [Client Component SSR]
+    ./app/resume/page.tsx [Server Component]
+[02:07:34.521] Browser ERROR   ./app/resume/page.tsx:120:35
+Parsing ecmascript source code failed
+  118 |             </TooltipTrigger>
+  119 |
+> 120 |             TooltipTrigger asChild>
+      |                                   ^
+  121 |               <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 mb-8 card-hover cursor-pointer print:bg-white print:text-black">
+  122 |                 <div className="flex items-center gap-3 mb-4">
+  123 |                   <GraduationCap className="w-6 h-6 text-accent" />
+
+Unexpected token. Did you mean `{'>'}` or `&gt;`?
+
+Import traces:
+  Client Component Browser:
+    ./app/resume/page.tsx [Client Component Browser]
+    ./app/resume/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/resume/page.tsx [Client Component SSR]
+    ./app/resume/page.tsx [Server Component]
+[02:07:37.521] Browser ERROR   ./app/resume/page.tsx:120:35
+Parsing ecmascript source code failed
+  118 |             </TooltipTrigger>
+  119 |
+> 120 |             TooltipTrigger asChild>
+      |                                   ^
+  121 |               <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 mb-8 card-hover cursor-pointer print:bg-white print:text-black">
+  122 |                 <div className="flex items-center gap-3 mb-4">
+  123 |                   <GraduationCap className="w-6 h-6 text-accent" />
+
+Unexpected token. Did you mean `{'>'}` or `&gt;`?
+
+Import traces:
+  Client Component Browser:
+    ./app/resume/page.tsx [Client Component Browser]
+    ./app/resume/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/resume/page.tsx [Client Component SSR]
+    ./app/resume/page.tsx [Server Component]
+[02:07:54.611] Server  LOG      ✓ Compiled in 38ms
+[02:08:12.188] Server  LOG      ✓ Compiled in 27ms
+[02:09:04.371] Server  LOG      ✓ Compiled in 37ms
+[02:09:14.138] Server  LOG      ✓ Compiled in 28ms
+[02:09:24.487] Server  LOG      ✓ Compiled in 36ms
+[02:09:29.610] Server  LOG      ✓ Compiled in 38ms
+[02:09:48.844] Server  LOG      ✓ Compiled in 36ms
+[02:09:53.099] Server  LOG      ✓ Compiled in 34ms
+[02:09:56.511] Server  LOG      ✓ Compiled in 33ms
+[02:10:02.366] Server  LOG      ✓ Compiled in 30ms
+[02:10:13.521] Server  LOG      ✓ Compiled in 21ms
+[02:10:19.854] Server  LOG      ✓ Compiled in 31ms
+[02:10:25.366] Server  LOG      ✓ Compiled in 31ms
+[02:10:46.318] Server  LOG      ✓ Compiled in 37ms
+[02:10:50.675] Server  LOG      ✓ Compiled in 33ms
+[02:10:59.648] Server  LOG      ✓ Compiled in 27ms
+[02:11:09.606] Server  LOG      ✓ Compiled in 35ms
+[02:11:22.607] Server  LOG      ✓ Compiled in 36ms
+[02:11:34.602] Server  LOG      ✓ Compiled in 43ms
+[02:11:54.591] Server  LOG      ✓ Compiled in 32ms
+[02:12:11.215] Server  LOG      ✓ Compiled in 36ms
+[02:12:17.077] Server  LOG      ✓ Compiled in 37ms
+[02:12:23.990] Server  LOG      ✓ Compiled in 35ms
+[02:12:50.244] Server  LOG      ✓ Compiled in 42ms
+[02:12:56.496] Server  LOG      ✓ Compiled in 36ms
+[02:13:10.242] Server  LOG      ✓ Compiled in 31ms
+[02:13:20.740] Server  LOG      ✓ Compiled in 32ms
+[02:13:42.950] Server  LOG      ✓ Compiled in 31ms
+[02:15:29.612] Server  LOG      ✓ Compiled in 40ms
+[02:15:45.760] Server  LOG      ✓ Compiled in 28ms
+[02:16:57.093] Server  LOG      ✓ Compiled in 26ms
+[02:17:16.470] Server  LOG      ✓ Compiled in 34ms
+[02:17:20.525] Server  LOG      ✓ Compiled in 32ms
+[02:17:39.081] Server  LOG      ✓ Compiled in 29ms
+[02:18:02.295] Server  LOG      ✓ Compiled in 29ms
+[02:18:10.502] Server  LOG      ✓ Compiled in 27ms
+[02:24:58.501] Server  LOG      ✓ Compiled in 40ms
+[02:25:08.414] Server  LOG      ✓ Compiled in 43ms
+[02:25:14.608] Server  LOG      ✓ Compiled in 37ms
+[02:25:58.361] Server  LOG      ✓ Compiled in 34ms
+[02:26:08.931] Server  LOG      ✓ Compiled in 31ms
+[02:26:18.017] Server  LOG      ✓ Compiled in 27ms
+[02:26:26.707] Server  LOG      ✓ Compiled in 32ms
+[02:26:31.612] Server  LOG      ✓ Compiled in 41ms
+[02:26:43.666] Server  LOG      ✓ Compiled in 27ms
+[02:26:58.998] Server  LOG      ✓ Compiled in 50ms
+[02:27:09.356] Server  LOG      ✓ Compiled in 28ms
+[02:27:21.612] Server  LOG      ✓ Compiled in 36ms
+[02:27:24.956] Server  LOG      ✓ Compiled in 35ms
+[02:28:36.215] Server  LOG      ✓ Compiled in 48ms
+[02:28:41.986] Server  LOG      ✓ Compiled in 26ms
+[02:29:04.183] Server  LOG      ✓ Compiled in 24ms
+[02:29:09.703] Server  LOG      ✓ Compiled in 26ms
+[02:29:14.978] Server  LOG      ✓ Compiled in 27ms
+[02:29:20.632] Server  LOG      ✓ Compiled in 27ms
+[02:29:34.611] Server  LOG      ✓ Compiled in 40ms
+[02:30:42.170] Server  LOG      ✓ Compiled in 27ms
+[02:30:45.815] Server  LOG      ✓ Compiled in 37ms
+[02:30:48.617] Server  LOG      ✓ Compiled in 19ms
+[02:30:53.837] Server  LOG      ✓ Compiled in 27ms
+[02:31:05.248] Server  LOG      ✓ Compiled in 41ms
+[02:31:07.446] Server  LOG      ✓ Compiled in 36ms
+[02:31:11.047] Server  LOG      ✓ Compiled in 34ms
+[02:31:19.194] Server  LOG      ✓ Compiled in 27ms
+[02:31:25.637] Server  LOG      ✓ Compiled in 26ms
+[02:31:30.599] Server  LOG      ✓ Compiled in 30ms
+[02:32:08.144] Server  LOG      ✓ Compiled in 34ms
+[02:32:30.610] Server  LOG      ✓ Compiled in 36ms
+[02:32:40.624] Server  LOG      ✓ Compiled in 51ms
+[02:33:10.554] Server  LOG      ✓ Compiled in 28ms
+[02:33:13.511] Server  LOG      ✓ Compiled in 33ms
+[02:33:24.274] Server  LOG      ✓ Compiled in 39ms
+[02:33:34.601] Server  LOG      ✓ Compiled in 33ms
+[02:33:48.434] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765801431019}
+[02:33:49.405] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765801432000}
+[02:34:29.611] Server  LOG      ✓ Compiled in 39ms
+[02:34:42.993] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/skills color: rgb(120, 120, 120) color: inherit {"dp":"/skills","o":"http://localhost:3000/skills","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765801485576}
+[02:34:44.177] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1765801486765}
