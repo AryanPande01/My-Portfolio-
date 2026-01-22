@@ -18,7 +18,7 @@ export default function AboutPage() {
               href="/"
               className="text-2xl font-bold text-white tracking-tight hover:text-white/90 transition-colors"
             >
-              Aryan Pande
+             Aryan Pande
             </Link>
             <div className="flex items-center gap-4">
               <Link href="/skills" className="nav-pill">
@@ -40,13 +40,14 @@ export default function AboutPage() {
           </div>
         </nav>
 
-        <main className="relative z-10 container mx-auto px-6 pt-32 pb-20 max-w-4xl">
+        <main className="relative z-10 container mx-auto px-6 pt-32 pb-20 max-w-4xl page-content">
           <Tooltip>
             <TooltipTrigger asChild>
-              <h1 className="text-5xl font-bold mb-4 text-center text-white">About Me</h1>
+              <h1 className="text-5xl font-bold mb-4 text-center text-white animated-gradient">About Me</h1>
             </TooltipTrigger>
-            <TooltipContent className="modern-tooltip">
-              <p>Get to know me better</p>
+            <TooltipContent className="enhanced-tooltip">
+              <p className="font-semibold">Get to Know Me</p>
+              <p className="text-xs opacity-80">Learn more about my background and interests</p>
             </TooltipContent>
           </Tooltip>
 
@@ -55,104 +56,120 @@ export default function AboutPage() {
           <div className="space-y-6">
             <Tooltip>
               <TooltipTrigger asChild>
-                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center">
-                      <Heart className="w-5 h-5 text-accent" />
+                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer relative overflow-hidden group page-content">
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500" />
+                  <div className="relative z-10">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Heart className="w-5 h-5 text-accent" />
+                      </div>
+                      <h2 className="text-2xl font-bold text-white group-hover:text-accent transition-colors duration-300">Who I Am</h2>
                     </div>
-                    <h2 className="text-2xl font-bold text-white">Who I Am</h2>
-                  </div>
-                  <p className="text-white/80 leading-relaxed">
-                    I'm a passionate Computer Science Engineer with a love for building innovative solutions. From
+                    <p className="text-white/80 leading-relaxed">
+                      I'm a passionate Computer Science Engineer with a love for building innovative solutions. From
                     crafting beautiful user interfaces to solving complex algorithmic challenges, I thrive on turning
                     ideas into reality through code. My journey in tech has been driven by curiosity and a constant
                     desire to learn and grow.
-                  </p>
+                    </p>
+                  </div>
                 </div>
               </TooltipTrigger>
-              <TooltipContent className="modern-tooltip">
-                <p>My background and identity</p>
+              <TooltipContent className="enhanced-tooltip">
+                <p className="font-semibold">My Background</p>
+                <p className="text-xs opacity-80">My background and identity</p>
               </TooltipContent>
             </Tooltip>
 
             <Tooltip>
               <TooltipTrigger asChild>
-                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center">
-                      <Code2 className="w-5 h-5 text-accent" />
+                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer relative overflow-hidden group page-content" style={{ animationDelay: "0.15s" }}>
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500" />
+                  <div className="relative z-10">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Code2 className="w-5 h-5 text-accent" />
+                      </div>
+                      <h2 className="text-2xl font-bold text-white group-hover:text-accent transition-colors duration-300">What I Love</h2>
                     </div>
-                    <h2 className="text-2xl font-bold text-white">What I Love</h2>
-                  </div>
-                  <p className="text-white/80 leading-relaxed mb-3">
-                    I'm deeply passionate about full-stack development and competitive programming. There's something
+                    <p className="text-white/80 leading-relaxed mb-3">
+                      I'm deeply passionate about full-stack development and competitive programming. There's something
                     incredibly satisfying about building a complete application from scratch and seeing users interact
                     with it. When I'm not developing, you'll find me:
-                  </p>
-                  <ul className="space-y-2 text-white/80">
-                    <li className="flex items-start gap-3">
-                      <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
-                      <span>Solving algorithmic challenges on LeetCode and CodeChef</span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
-                      <span>Exploring new technologies and frameworks</span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
-                      <span>Contributing to open-source projects</span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
-                      <span>Learning about system design and software architecture</span>
-                    </li>
-                  </ul>
+                    </p>
+                    <ul className="space-y-2 text-white/80">
+                      <li className="flex items-start gap-3">
+                        <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                        <span>Solving algorithmic challenges on LeetCode and CodeChef</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                        <span>Exploring new technologies and frameworks</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                        <span>Contributing to open-source projects</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
+                        <span>Learning about system design and software architecture</span>
+                      </li>
+                    </ul>
+                  </div>
                 </div>
               </TooltipTrigger>
-              <TooltipContent className="modern-tooltip">
-                <p>My interests and hobbies</p>
+              <TooltipContent className="enhanced-tooltip">
+                <p className="font-semibold">My Interests</p>
+                <p className="text-xs opacity-80">My interests and hobbies</p>
               </TooltipContent>
             </Tooltip>
 
             <Tooltip>
               <TooltipTrigger asChild>
-                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center">
-                      <Rocket className="w-5 h-5 text-accent" />
+                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer relative overflow-hidden group page-content" style={{ animationDelay: "0.3s" }}>
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500" />
+                  <div className="relative z-10">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Rocket className="w-5 h-5 text-accent" />
+                      </div>
+                      <h2 className="text-2xl font-bold text-white group-hover:text-accent transition-colors duration-300">My Journey</h2>
                     </div>
-                    <h2 className="text-2xl font-bold text-white">My Journey</h2>
+                    <p className="text-white/80 leading-relaxed">
+                      ////
+                    </p>
                   </div>
-                  <p className="text-white/80 leading-relaxed">
-                    ////
-                  </p>
                 </div>
               </TooltipTrigger>
-              <TooltipContent className="modern-tooltip">
-                <p>How I got here</p>
+              <TooltipContent className="enhanced-tooltip">
+                <p className="font-semibold">My Path</p>
+                <p className="text-xs opacity-80">How I got here</p>
               </TooltipContent>
             </Tooltip>
 
             <Tooltip>
               <TooltipTrigger asChild>
-                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer">
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center">
-                      <Target className="w-5 h-5 text-accent" />
+                <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover cursor-pointer relative overflow-hidden group page-content" style={{ animationDelay: "0.45s" }}>
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500" />
+                  <div className="relative z-10">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Target className="w-5 h-5 text-accent" />
+                      </div>
+                      <h2 className="text-2xl font-bold text-white group-hover:text-accent transition-colors duration-300">Looking Ahead</h2>
                     </div>
-                    <h2 className="text-2xl font-bold text-white">Looking Ahead</h2>
-                  </div>
-                  <p className="text-white/80 leading-relaxed">
-                    I'm currently seeking opportunities where I can contribute to meaningful projects and continue
+                    <p className="text-white/80 leading-relaxed">
+                      I'm currently seeking opportunities where I can contribute to meaningful projects and continue
                     growing as a developer. My goal is to work with talented teams on challenging problems that have
                     real-world impact. I'm particularly interested in roles that involve full-stack development, system
                     design, and working with cutting-edge technologies. I believe in writing code that not only works
                     but is also elegant, efficient, and maintainable.
-                  </p>
+                    </p>
+                  </div>
                 </div>
               </TooltipTrigger>
-              <TooltipContent className="modern-tooltip">
-                <p>My aspirations and goals</p>
+              <TooltipContent className="enhanced-tooltip">
+                <p className="font-semibold">My Goals</p>
+                <p className="text-xs opacity-80">My aspirations and goals</p>
               </TooltipContent>
             </Tooltip>
           </div>

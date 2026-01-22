@@ -737,14 +737,14 @@ function ResumePage() {
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                                        children: "sasaaffffdsfasfadsfsfasfasdfasfasdf"
+                                                                        children: "----------------------------------------------"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/resume/page.tsx",
                                                                         lineNumber: 164,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                                        children: "sasaaffffdsfasfadsfsfasfasdfasfasdf"
+                                                                        children: "----------------------------------------------"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/resume/page.tsx",
                                                                         lineNumber: 165,
@@ -766,7 +766,7 @@ function ResumePage() {
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                                 className: "text-xl font-semibold text-white print:text-black",
-                                                                children: "Senior Devloper"
+                                                                children: "Web Devloper and Senior Cordinator"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/resume/page.tsx",
                                                                 lineNumber: 169,
@@ -774,7 +774,7 @@ function ResumePage() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "text-accent mb-2",
-                                                                children: "CRISPR club,IIIT N"
+                                                                children: "Esummit 2026 ,Ecell ,IIIT N"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/resume/page.tsx",
                                                                 lineNumber: 170,
@@ -782,7 +782,7 @@ function ResumePage() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "text-sm text-white/70 mb-3 print:text-gray-600",
-                                                                children: "Augest 2025 - Present"
+                                                                children: "October 2025 - January 2026"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/resume/page.tsx",
                                                                 lineNumber: 171,
@@ -799,14 +799,14 @@ function ResumePage() {
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                                        children: "sasaaffffdsfasfadsfsfasfasdfasfasdf"
+                                                                        children: "----------------------------------------------"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/resume/page.tsx",
                                                                         lineNumber: 174,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                                        children: "sasaaffffdsfasfadsfsfasfasdfasfasdf"
+                                                                        children: "----------------------------------------------"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/resume/page.tsx",
                                                                         lineNumber: 175,
@@ -828,7 +828,7 @@ function ResumePage() {
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                                 className: "text-xl font-semibold text-white print:text-black",
-                                                                children: "Web Devloper and Senior Cordinator"
+                                                                children: "Senior Devloper"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/resume/page.tsx",
                                                                 lineNumber: 180,
@@ -836,7 +836,7 @@ function ResumePage() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "text-accent mb-2",
-                                                                children: "Esummit 2025 ,Ecell ,IIIT N"
+                                                                children: "CRISPR club,IIIT N"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/resume/page.tsx",
                                                                 lineNumber: 181,
@@ -844,7 +844,7 @@ function ResumePage() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "text-sm text-white/70 mb-3 print:text-gray-600",
-                                                                children: "October 2025 - January 2026"
+                                                                children: "Augest 2025 - Present"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/resume/page.tsx",
                                                                 lineNumber: 182,
@@ -861,14 +861,14 @@ function ResumePage() {
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                                        children: "sasaaffffdsfasfadsfsfasfasdfasfasdf"
+                                                                        children: "----------------------------------------------"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/resume/page.tsx",
                                                                         lineNumber: 185,
                                                                         columnNumber: 23
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                                                        children: "sasaaffffdsfasfadsfsfasfasdfasfasdf"
+                                                                        children: "----------------------------------------------"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/resume/page.tsx",
                                                                         lineNumber: 186,
@@ -963,7 +963,7 @@ function ResumePage() {
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                         className: "text-sm text-white/70 print:text-gray-600",
-                                                                        children: "Udemy "
+                                                                        children: "Udemy"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/app/resume/page.tsx",
                                                                         lineNumber: 206,

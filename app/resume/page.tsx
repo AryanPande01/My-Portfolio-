@@ -119,7 +119,7 @@ export default function ResumePage() {
                 <div className="space-y-4">
                   <div>
                     <h3 className="text-xl font-semibold text-white print:text-black">
-                      Class 12th , CBSE 
+                      Class 12th , CBSE
                     </h3>
                     <p className="text-accent">Prerna International School,Nagpur </p>
                     <p className="text-sm text-white/70 print:text-gray-600">2022 - 2024 | Percentage:94.4%</p>
@@ -161,29 +161,29 @@ export default function ResumePage() {
                     <p className="text-sm text-white/70 mb-3 print:text-gray-600">Augest 2025 - Oct 2025</p>
                     <ul className="list-disc list-inside space-y-1 text-sm text-white/70 print:text-gray-700">
                       <li>-----------------------------------------------</li>
-                      <li>sasaaffffdsfasfadsfsfasfasdfasfasdf</li>
-                      <li>sasaaffffdsfasfadsfsfasfasdfasfasdf</li>
+                      <li>----------------------------------------------</li>
+                      <li>----------------------------------------------</li>
                     </ul>
                   </div>
+                  <div>
+                    <h3 className="text-xl font-semibold text-white print:text-black">Web Devloper and Senior Cordinator</h3>
+                    <p className="text-accent mb-2">Esummit 2026 ,Ecell ,IIIT N</p>
+                    <p className="text-sm text-white/70 mb-3 print:text-gray-600">October 2025 - January 2026</p>
+                    <ul className="list-disc list-inside space-y-1 text-sm text-white/70 print:text-gray-700">
+                      <li>-----------------------------------------------</li>
+                      <li>----------------------------------------------</li>
+                      <li>----------------------------------------------</li>
+                    </ul>
+                  </div>
+
                   <div>
                     <h3 className="text-xl font-semibold text-white print:text-black">Senior Devloper</h3>
                     <p className="text-accent mb-2">CRISPR club,IIIT N</p>
                     <p className="text-sm text-white/70 mb-3 print:text-gray-600">Augest 2025 - Present</p>
                     <ul className="list-disc list-inside space-y-1 text-sm text-white/70 print:text-gray-700">
                       <li>-----------------------------------------------</li>
-                      <li>sasaaffffdsfasfadsfsfasfasdfasfasdf</li>
-                      <li>sasaaffffdsfasfadsfsfasfasdfasfasdf</li>
-                    </ul>
-                  </div>
-
-                  <div>
-                    <h3 className="text-xl font-semibold text-white print:text-black">Web Devloper and Senior Cordinator</h3>
-                    <p className="text-accent mb-2">Esummit 2025 ,Ecell ,IIIT N</p>
-                    <p className="text-sm text-white/70 mb-3 print:text-gray-600">October 2025 - January 2026</p>
-                    <ul className="list-disc list-inside space-y-1 text-sm text-white/70 print:text-gray-700">
-                      <li>-----------------------------------------------</li>
-                      <li>sasaaffffdsfasfadsfsfasfasdfasfasdf</li>
-                      <li>sasaaffffdsfasfadsfsfasfasdfasfasdf</li>
+                      <li>----------------------------------------------</li>
+                      <li>----------------------------------------------</li>
                     </ul>
                   </div>
                 </div>
@@ -203,14 +203,14 @@ export default function ResumePage() {
                     <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
                     <div>
                       <p className="font-medium text-white print:text-black">The MERN Full stack Guide</p>
-                      <p className="text-sm text-white/70 print:text-gray-600">Udemy </p>
+                      <p className="text-sm text-white/70 print:text-gray-600">Udemy</p>
                     </div>
                   </li>
                   <li className="flex items-start gap-3">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2"></div>
                     <div>
                       <p className="font-medium text-white print:text-black">
-                        Web 3 and Blockchain
+                       Web 3 and Blockchain
                       </p>
                       <p className="text-sm text-white/70 print:text-gray-600">Indian Institute Of Information Technology,Sri City</p>
                     </div>

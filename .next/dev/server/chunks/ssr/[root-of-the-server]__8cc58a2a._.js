@@ -72,7 +72,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$vercel$2f$
 ;
 ;
 const metadata = {
-    title: "Aryan Pande | Developer Portfolio",
+    title: "-------  | Developer Portfolio",
     description: "Computer Science Engineer, Full Stack Developer, Competitive Programmer, and Software Developer. Explore my projects, skills, and experience.",
     generator: "v0.app",
     icons: {

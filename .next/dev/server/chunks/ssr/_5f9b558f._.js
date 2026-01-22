@@ -226,7 +226,7 @@ function Home() {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "text-2xl font-bold text-white tracking-tight",
-                                children: "Aryan Pande"
+                                children: "Aryan Pande "
                             }, void 0, false, {
                                 fileName: "[project]/app/page.tsx",
                                 lineNumber: 78,
@@ -443,7 +443,7 @@ function Home() {
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
-                    className: "relative z-10 min-h-screen flex items-center justify-center px-8",
+                    className: "relative z-10 min-h-screen flex items-center justify-center px-8 page-content",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center",
                         children: [
@@ -908,7 +908,7 @@ function Home() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                 className: "text-xs opacity-80",
-                                                                children: "Drop me a message at aryan.pande@example.com"
+                                                                children: "Drop me a message at aryanpande01@gmail.com"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/app/page.tsx",
                                                                 lineNumber: 258,
@@ -1156,7 +1156,7 @@ function Home() {
                                                         columnNumber: 13
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                        href: "mailto:aryan.pande@example.com",
+                                                        href: "mailto:-----------",
                                                         className: "text-zinc-600 hover:text-zinc-900 text-sm",
                                                         children: "aryanpande01@gmail.com"
                                                     }, void 0, false, {
@@ -1197,7 +1197,7 @@ function Home() {
                                                         columnNumber: 13
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                        href: "tel:+9860827832",
+                                                        href: "",
                                                         className: "text-zinc-600 hover:text-zinc-900 text-sm",
                                                         children: "+91 9860827832"
                                                     }, void 0, false, {
@@ -1282,7 +1282,7 @@ function Home() {
                                                         target: "_blank",
                                                         rel: "noopener noreferrer",
                                                         className: "text-zinc-600 hover:text-zinc-900 text-sm",
-                                                        children: "github.com/aryanpande"
+                                                        children: "github.com/AryanPande01"
                                                     }, void 0, false, {
                                                         fileName: "[project]/app/page.tsx",
                                                         lineNumber: 366,

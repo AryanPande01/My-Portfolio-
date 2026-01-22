@@ -107,80 +107,95 @@ export default function ProjectsPage() {
           </div>
         </nav>
 
-        <main className="relative z-10 container mx-auto px-6 pt-32 pb-20">
+        <main className="relative z-10 container mx-auto px-6 pt-32 pb-20 page-content">
           <Tooltip>
             <TooltipTrigger asChild>
-              <h1 className="text-5xl font-bold mb-4 text-center text-white">Projects</h1>
+              <h1 className="text-5xl font-bold mb-4 text-center text-white animated-gradient">Projects</h1>
             </TooltipTrigger>
-            <TooltipContent className="modern-tooltip">
-              <p>Check out what I've built</p>
+            <TooltipContent className="enhanced-tooltip">
+              <p className="font-semibold">My Work</p>
+              <p className="text-xs opacity-80">Check out what I've built</p>
             </TooltipContent>
           </Tooltip>
 
           <p className="text-white/70 text-center mb-16 text-lg">A showcase of my work and the problems I've solved</p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {projects.map((project) => (
+            {projects.map((project, index) => (
               <Tooltip key={project.title}>
                 <TooltipTrigger asChild>
-                  <div className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover">
-                    <h3 className="text-xl font-semibold mb-3 text-white">{project.title}</h3>
-                    <p className="text-white/70 text-sm mb-4 leading-relaxed">{project.description}</p>
+                  <div
+                    className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-6 card-hover relative overflow-hidden group page-content"
+                    style={{
+                      animationDelay: `${index * 0.1}s`,
+                    }}
+                  >
+                    <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500" />
+                    <div className="relative z-10">
+                      <h3 className="text-xl font-semibold mb-3 text-white group-hover:text-accent transition-colors duration-300">
+                        {project.title}
+                      </h3>
+                      <p className="text-white/70 text-sm mb-4 leading-relaxed">{project.description}</p>
 
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      {project.tech.map((tech) => (
-                        <Tooltip key={tech}>
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {project.tech.map((tech) => (
+                          <Tooltip key={tech}>
+                            <TooltipTrigger asChild>
+                              <span className="px-2 py-1 bg-white/10 text-white/90 rounded text-xs cursor-pointer hover:bg-accent hover:text-white transition-all duration-300 hover:scale-105">
+                                {tech}
+                              </span>
+                            </TooltipTrigger>
+                            <TooltipContent className="enhanced-tooltip">
+                              <p className="font-semibold">Technology</p>
+                              <p className="text-xs opacity-80">Built with {tech}</p>
+                            </TooltipContent>
+                          </Tooltip>
+                        ))}
+                      </div>
+
+                      <div className="flex gap-3">
+                        <Tooltip>
                           <TooltipTrigger asChild>
-                            <span className="px-2 py-1 bg-white/10 text-white/90 rounded text-xs cursor-pointer hover:bg-accent hover:text-white transition-colors">
-                              {tech}
-                            </span>
+                            <a
+                              href={project.github}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="flex items-center gap-2 text-sm text-white/70 hover:text-accent transition-all duration-300 hover:scale-105"
+                            >
+                              <Github className="w-4 h-4" />
+                              Code
+                            </a>
                           </TooltipTrigger>
-                          <TooltipContent className="modern-tooltip">
-                            <p>Built with {tech}</p>
+                          <TooltipContent className="enhanced-tooltip">
+                            <p className="font-semibold">Source Code</p>
+                            <p className="text-xs opacity-80">View the source code on GitHub</p>
                           </TooltipContent>
                         </Tooltip>
-                      ))}
-                    </div>
 
-                    <div className="flex gap-3">
-                      <Tooltip>
-                        <TooltipTrigger asChild>
-                          <a
-                            href={project.github}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="flex items-center gap-2 text-sm text-white/70 hover:text-accent transition-colors"
-                          >
-                            <Github className="w-4 h-4" />
-                            Code
-                          </a>
-                        </TooltipTrigger>
-                        <TooltipContent className="modern-tooltip">
-                          <p>View the source code on GitHub</p>
-                        </TooltipContent>
-                      </Tooltip>
-
-                      <Tooltip>
-                        <TooltipTrigger asChild>
-                          <a
-                            href={project.demo}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="flex items-center gap-2 text-sm text-white/70 hover:text-accent transition-colors"
-                          >
-                            <ExternalLink className="w-4 h-4" />
-                            Demo
-                          </a>
-                        </TooltipTrigger>
-                        <TooltipContent className="modern-tooltip">
-                          <p>See the live demo</p>
-                        </TooltipContent>
-                      </Tooltip>
+                        <Tooltip>
+                          <TooltipTrigger asChild>
+                            <a
+                              href={project.demo}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="flex items-center gap-2 text-sm text-white/70 hover:text-accent transition-all duration-300 hover:scale-105"
+                            >
+                              <ExternalLink className="w-4 h-4" />
+                              Demo
+                            </a>
+                          </TooltipTrigger>
+                          <TooltipContent className="enhanced-tooltip">
+                            <p className="font-semibold">Live Demo</p>
+                            <p className="text-xs opacity-80">See the live demo</p>
+                          </TooltipContent>
+                        </Tooltip>
+                      </div>
                     </div>
                   </div>
                 </TooltipTrigger>
-                <TooltipContent className="modern-tooltip">
-                  <p>Click to explore {project.title}</p>
+                <TooltipContent className="enhanced-tooltip">
+                  <p className="font-semibold">Project Details</p>
+                  <p className="text-xs opacity-80">Click to explore {project.title}</p>
                 </TooltipContent>
               </Tooltip>
             ))}

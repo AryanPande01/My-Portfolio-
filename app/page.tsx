@@ -75,7 +75,7 @@ export default function Home() {
 
         <header className="fixed top-0 left-0 right-0 z-50 px-8 py-6">
           <nav className="max-w-7xl mx-auto flex items-center justify-between">
-            <div className="text-2xl font-bold text-white tracking-tight">Aryan Pande</div>
+            <div className="text-2xl font-bold text-white tracking-tight">Aryan Pande </div>
 
             <div className="flex items-center gap-4">
               <Tooltip>
@@ -136,7 +136,7 @@ export default function Home() {
           </nav>
         </header>
 
-        <main className="relative z-10 min-h-screen flex items-center justify-center px-8">
+        <main className="relative z-10 min-h-screen flex items-center justify-center px-8 page-content">
           <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8 fade-in">
               <Tooltip>
@@ -255,7 +255,7 @@ export default function Home() {
                   </TooltipTrigger>
                   <TooltipContent side="left" className="modern-tooltip">
                     <p className="font-medium">Send me an email</p>
-                    <p className="text-xs opacity-80">Drop me a message at aryan.pande@example.com</p>
+                    <p className="text-xs opacity-80">Drop me a message at aryanpande01@gmail.com</p>
                   </TooltipContent>
                 </Tooltip>
 
@@ -328,7 +328,7 @@ export default function Home() {
           <div>
             <p className="font-semibold text-zinc-900">Email</p>
             <a
-              href="mailto:aryan.pande@example.com"
+              href="mailto:-----------"
               className="text-zinc-600 hover:text-zinc-900 text-sm"
             >
               aryanpande01@gmail.com
@@ -341,7 +341,7 @@ export default function Home() {
           <div>
             <p className="font-semibold text-zinc-900">Phone</p>
             <a
-              href="tel:+9860827832"
+              href=""
               className="text-zinc-600 hover:text-zinc-900 text-sm"
             >
               +91 9860827832
@@ -369,7 +369,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="text-zinc-600 hover:text-zinc-900 text-sm"
             >
-              github.com/aryanpande
+              github.com/AryanPande01
             </a>
           </div>
         </div>
@@ -424,10 +424,10 @@ export default function Home() {
                   <div>
                     <p className="font-semibold text-background">Email</p>
                     <a
-                      href="mailto:aryan.pande@example.com"
+                      href="mailto:--------"
                       className="text-background/70 hover:text-background text-sm"
                     >
-                      aryan.pande@example.com
+                      ---------
                     </a>
                   </div>
                 </div>
@@ -455,12 +455,12 @@ export default function Home() {
                   <div>
                     <p className="font-semibold text-background">GitHub</p>
                     <a
-                      href="https://github.com/aryanpande"
+                      href="---------"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-background/70 hover:text-background text-sm"
                     >
-                      github.com/aryanpande
+                      -----
                     </a>
                   </div>
                 </div>
@@ -470,12 +470,12 @@ export default function Home() {
                   <div>
                     <p className="font-semibold text-background">LinkedIn</p>
                     <a
-                      href="https://linkedin.com/in/aryanpande"
+                      href="---------"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-background/70 hover:text-background text-sm"
                     >
-                      linkedin.com/in/aryanpande
+                      ---------
                     </a>
                   </div>
                 </div>
